@@ -117,12 +117,16 @@ Fluxo de desenvolvimento:
 6. Versionamento com Git e GitHub.
 7. Publicação e validação da versão hospedada.
 
-## Autor
+## Sobre o Desenvolvedor
 
-**Daniel Poubel**
+<div align="center">
+
+# Daniel Poubel Martelletti
  
 Desenvolvedor de Software & Especialista em Soluções Digitais
 
 ---
 
-Este projeto representa a aplicação prática dos meus conhecimentos em desenvolvimento web, organização de código, qualidade de software e publicação de aplicações.
+🔗 Meus Links: [https://linktr.ee/danielpoubel.dev]
+
+</div>
