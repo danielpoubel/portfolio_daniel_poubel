@@ -1,10 +1,8 @@
 # Daniel Poubel | Portfólio Profissional
 
-![Status](https://img.shields.io/badge/Status-Publicado-success)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![QA](https://img.shields.io/badge/Quality_Assurance-Documentado-7652D9)
 
 Portfólio profissional desenvolvido para apresentar minha trajetória, conhecimentos técnicos e projetos na área de desenvolvimento de software.
 
@@ -119,12 +117,16 @@ Fluxo de desenvolvimento:
 6. Versionamento com Git e GitHub.
 7. Publicação e validação da versão hospedada.
 
-## Autor
+## Sobre o Desenvolvedor
 
-**Daniel Poubel**
+<div align="center">
+
+# Daniel Poubel Martelletti
  
 Desenvolvedor de Software & Especialista em Soluções Digitais
 
 ---
 
-Este projeto representa a aplicação prática dos meus conhecimentos em desenvolvimento web, organização de código, qualidade de software e publicação de aplicações.
+🔗 Meus Links: [https://linktr.ee/danielpoubel.dev]
+
+</div>
